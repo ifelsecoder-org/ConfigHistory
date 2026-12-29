@@ -1,5 +1,6 @@
 package dev.skewlith.confighistory;
 
+import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 import org.bukkit.event.EventHandler;
@@ -25,8 +26,9 @@ public final class ConfigHistory extends JavaPlugin implements Listener {
             getServer().getPluginManager().disablePlugin(this);
             return;
         }
-        registerCommand("confighistory", "List, compare and restore config files", List.of("cfh"),
-                new HistoryCommand(this, history, messages));
+        getLifecycleManager().registerEventHandler(LifecycleEvents.COMMANDS, event -> event.registrar().register(
+                "confighistory", "List, compare and restore config files", List.of("cfh"),
+                new HistoryCommand(this, history, messages)));
         getServer().getPluginManager().registerEvents(this, this);
     }
 

@@ -45,7 +45,7 @@ A restore first saves the file as it is now, then replaces it in one step. The a
 
 ## Requirements
 
-Paper or Folia 26.3, or Paper 26.4.1, and Java 25.
+Paper 1.21 to 26.4.1 or Folia 1.21.4 to 26.3, with Java 21 or newer. Tested on Paper 1.21, 1.21.11, 26.3 and 26.4.1 and on Folia 1.21.4, 1.21.11 and 26.3.
 
 ## Commands and permissions
 

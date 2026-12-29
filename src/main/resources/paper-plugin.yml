@@ -2,7 +2,7 @@ name: ConfigHistory
 version: '${version}'
 main: dev.skewlith.confighistory.ConfigHistory
 bootstrapper: dev.skewlith.confighistory.Bootstrap
-api-version: '26.3'
+api-version: '1.21'
 description: Made By Skewlith
 author: Skewlith
 folia-supported: true
