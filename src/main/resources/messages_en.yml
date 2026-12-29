@@ -1,0 +1,29 @@
+usage: |-
+  <gray>/confighistory list [file] [page]
+  /confighistory diff \<number> [page]
+  /confighistory restore \<number>
+list-header: '<gold>Config changes, newest first <gray>(page <page> of <pages>, <files> files watched)'
+list-empty: '<gray>No changes recorded yet. <files> files are watched.'
+list-no-match: '<red>No recorded file matches <filter>.'
+list-row: '<yellow>#<id></yellow> <gray><time></gray> <white><file></white> <green>+<added></green> <red>-<removed></red> <gray><when></gray>'
+list-hint: '<gray>Click a line or use /confighistory diff \<number> to see what changed.'
+hover-diff: Show this change
+first-version: first version
+deleted: deleted
+when:
+  between-runs: between two runs
+  startup: during startup
+  running: while running
+  shutdown: before shutdown
+  restore: restored by an admin
+diff-header: '<gold>#<id> <white><file></white> <gray><time>, <when> (page <page> of <pages>)'
+diff-first: '<gray>This is the oldest version kept, so there is nothing to compare it with. All of it is shown.'
+diff-same: '<gray>The text is the same. Only line endings changed.'
+restore-old: '<yellow>[Before this change: /confighistory restore <id>]'
+restore-new: '<yellow>[After this change: /confighistory restore <id>]'
+next-page: '<yellow>[Next page]'
+unknown: '<red>There is no version #<id>. Use /confighistory list.'
+restored: '<green>Restored <file> to version #<id>. Restart the server to use it.'
+undo: '<yellow>[Undo with /confighistory restore <id>]'
+unchanged: '<gray><file> is already the same as version #<id>.'
+failed: '<red>That did not work, and no config file was changed: <reason>'

@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+}
+
+group = 'dev.skewlith'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:26.3.build.278-stable'
+
+    testImplementation 'io.papermc.paper:paper-api:26.3.build.278-stable'
+    testImplementation platform('org.junit:junit-bom:6.1.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    def props = [version: project.version]
+    inputs.properties props
+    filesMatching('paper-plugin.yml') { expand props }
+}
+
+test {
+    useJUnitPlatform()
+    maxHeapSize = '1G'
+}
+
+jar {
+    from('LICENSE')
+}

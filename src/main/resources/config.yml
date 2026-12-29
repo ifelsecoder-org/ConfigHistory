@@ -1,0 +1,24 @@
+# Restart the server after a change in this file.
+
+# Language of plugin messages: en or vi
+language: en
+# Minutes between two checks while the server runs. Files are also checked at startup and shutdown.
+interval-minutes: 5
+# How many versions of one file to keep. The lowest possible value is 2.
+keep-versions: 50
+# Delete a version this many days after it was replaced by a newer one. 0 keeps it forever.
+# The newest version of a file is never deleted.
+keep-days: 90
+# Larger files are ignored.
+max-file-size-kb: 1024
+# A file that changed this many times within 24 hours while the server was running is probably data, not a config.
+# It is then only recorded at startup and shutdown, until the 24 hours have passed.
+max-changes-per-day: 12
+# Files to ignore, relative to the server folder. * stops at a folder border, ** does not.
+exclude:
+- plugins/.paper-remapped/**
+- '**/{playerdata,player-data,userdata,players,users}/**'
+- '**/{cache,.cache,caches,tmp,temp,logs,backups,libs}/**'
+- '**/tiles/**'
+# Files named after a player UUID
+- '**/????????-????-????-????-????????????.*'

@@ -1,0 +1,16 @@
+name: ConfigHistory
+version: '${version}'
+main: dev.skewlith.confighistory.ConfigHistory
+bootstrapper: dev.skewlith.confighistory.Bootstrap
+api-version: '26.3'
+description: Made By Skewlith
+author: Skewlith
+folia-supported: true
+website: https://skewlith.com
+permissions:
+  confighistory.use:
+    description: Allows listing changes and viewing diffs
+    default: op
+  confighistory.restore:
+    description: Allows restoring a file to an earlier version
+    default: op

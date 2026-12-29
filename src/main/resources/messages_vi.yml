@@ -1,0 +1,29 @@
+usage: |-
+  <gray>/confighistory list [file] [trang]
+  /confighistory diff <số> [trang]
+  /confighistory restore <số>
+list-header: '<gold>Các thay đổi config, mới nhất trước <gray>(trang <page>/<pages>, đang theo dõi <files> file)'
+list-empty: '<gray>Chưa ghi nhận thay đổi nào. Đang theo dõi <files> file.'
+list-no-match: '<red>Không có file nào khớp với <filter>.'
+list-row: '<yellow>#<id></yellow> <gray><time></gray> <white><file></white> <green>+<added></green> <red>-<removed></red> <gray><when></gray>'
+list-hint: '<gray>Bấm vào một dòng hoặc dùng /confighistory diff <số> để xem nội dung thay đổi.'
+hover-diff: Xem thay đổi này
+first-version: phiên bản đầu
+deleted: đã xóa
+when:
+  between-runs: giữa hai lần chạy
+  startup: trong lúc khởi động
+  running: lúc server đang chạy
+  shutdown: trước khi tắt server
+  restore: do admin khôi phục
+diff-header: '<gold>#<id> <white><file></white> <gray><time>, <when> (trang <page>/<pages>)'
+diff-first: '<gray>Đây là phiên bản cũ nhất còn lưu nên không có gì để so sánh. Dưới đây là toàn bộ nội dung.'
+diff-same: '<gray>Nội dung giống nhau, chỉ khác ký tự xuống dòng.'
+restore-old: '<yellow>[Trước thay đổi này: /confighistory restore <id>]'
+restore-new: '<yellow>[Sau thay đổi này: /confighistory restore <id>]'
+next-page: '<yellow>[Trang sau]'
+unknown: '<red>Không có phiên bản #<id>. Hãy dùng /confighistory list.'
+restored: '<green>Đã khôi phục <file> về phiên bản #<id>. Khởi động lại server để áp dụng.'
+undo: '<yellow>[Hoàn tác bằng /confighistory restore <id>]'
+unchanged: '<gray><file> đã giống hệt phiên bản #<id>.'
+failed: '<red>Không thực hiện được, chưa có file config nào bị thay đổi: <reason>'
